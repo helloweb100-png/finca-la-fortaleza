@@ -502,7 +502,9 @@
       v.setAttribute('aria-label', 'Video del recorrido por Finca La Fortaleza');
       lbC.appendChild(v);
     } else {
-      const i = document.createElement('img'); i.src = btn.dataset.src; i.alt = btn.dataset.alt || ''; lbC.appendChild(i);
+      const i = document.createElement('img'); i.src = btn.dataset.src; i.alt = btn.dataset.alt || '';
+      if (btn.dataset.zoom) i.className = 'lb--zoom';
+      lbC.appendChild(i);
     }
     lb.hidden = false; document.body.style.overflow = 'hidden'; lbX.focus();
   }
