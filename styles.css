@@ -556,6 +556,8 @@ em{font-style:italic;color:var(--em,var(--laja))}
 .ubicacion__txt>p:not(.kicker){color:var(--tinta-2)}
 .dir{display:flex;gap:.8rem;align-items:flex-start;padding:1.1rem 1.2rem;border-radius:18px;background:var(--blanco-calido);border:1px solid rgba(35,31,27,.1);color:var(--laja)}
 .dir p{color:var(--tinta);font-weight:600;font-size:.95rem}
+.dir>div{min-width:0}
+.dir__tel a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;text-underline-offset:4px}
 .btns{display:flex;flex-wrap:wrap;gap:.8rem}
 .ubicacion__mapa{display:grid;gap:1.2rem}
 .mapa{background:var(--blanco-calido);border:1px solid rgba(35,31,27,.1);border-radius:24px;padding:.5rem;box-shadow:var(--sombra)}
@@ -653,6 +655,9 @@ em{font-style:italic;color:var(--em,var(--laja))}
 .info__fila{display:flex;gap:.7rem;align-items:flex-start;color:rgba(255,255,255,.92)}
 .info__fila svg{flex:none;color:var(--farol-claro);margin-top:.15rem}
 .info__fila a{font-weight:700;text-underline-offset:4px}
+.info__fila--tel{align-items:center}
+.info__fila--tel svg{margin-top:0}
+.info__fila--tel a{display:inline-flex;align-items:center;min-height:44px}
 .info__qr{display:grid;justify-items:center;gap:.6rem;width:fit-content;padding:.9rem .9rem .7rem;border-radius:20px;background:#fff;color:var(--tinta)}
 .info__qr img{width:clamp(150px,46vw,180px);height:auto;display:block}
 .info__qr figcaption{font:700 .85rem var(--f-ui);letter-spacing:.1em;text-transform:uppercase}
@@ -683,7 +688,7 @@ em{font-style:italic;color:var(--em,var(--laja))}
 .footer__linea{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1.6rem;font-size:.8rem}
 .arriba{flex:none;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--farol);color:var(--farol);display:grid;place-items:center;transition:background .3s,color .3s}
 .arriba:hover{background:var(--farol);color:var(--volcan)}
-@media(max-width:799px){.footer__cols nav a{display:block;padding:.6rem 0}}
+@media(max-width:799px){.footer__cols nav a{display:block;padding:.6rem 0}.footer__cols p a{display:inline-block;padding:.6rem 0}.footer__cols p:has(>a){margin-bottom:0}}
 @media(min-width:800px){.footer__cols{grid-template-columns:1fr 1.3fr 1fr}}
 
 /* ---------- WhatsApp flotante ---------- */
