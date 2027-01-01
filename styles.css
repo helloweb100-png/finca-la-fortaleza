@@ -653,6 +653,9 @@ em{font-style:italic;color:var(--em,var(--laja))}
 .info__fila{display:flex;gap:.7rem;align-items:flex-start;color:rgba(255,255,255,.92)}
 .info__fila svg{flex:none;color:var(--farol-claro);margin-top:.15rem}
 .info__fila a{font-weight:700;text-underline-offset:4px}
+.info__qr{display:grid;justify-items:center;gap:.6rem;width:fit-content;padding:.9rem .9rem .7rem;border-radius:20px;background:#fff;color:var(--tinta)}
+.info__qr img{width:clamp(150px,46vw,180px);height:auto;display:block}
+.info__qr figcaption{font:700 .85rem var(--f-ui);letter-spacing:.1em;text-transform:uppercase}
 .info__rouen{font:italic 600 1.3rem var(--f-display);color:var(--farol-claro)}
 .info__aviso{font-size:.8rem;color:rgba(255,255,255,.7)}
 @media(min-width:640px){
